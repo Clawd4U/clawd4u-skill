@@ -1,0 +1,25 @@
+{
+  "name": "fourmeme-launch-skill",
+  "version": "1.0.0",
+  "description": "OpenClaw skill for launching tokens on Four.meme",
+  "type": "module",
+  "scripts": {
+    "launch": "node scripts/launch-token.js",
+    "balance": "node scripts/check-balance.js"
+  },
+  "keywords": [
+    "fourmeme",
+    "token",
+    "launch",
+    "bsc",
+    "memecoin"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.4",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0",
+    "form-data": "^4.0.5"
+  }
+}
